@@ -16,25 +16,25 @@
       "suggested_key": {
         "default": "Alt+1"
       },
-      "description": "出勤の定型文を挿入"
+      "description": "出社の定型文を挿入"
     },
     "insert-2": {
       "suggested_key": {
         "default": "Alt+2"
       },
-      "description": "退勤の定型文を挿入"
+      "description": "退社の定型文を挿入"
     },
     "insert-3": {
       "suggested_key": {
         "default": "Alt+3"
       },
-      "description": "休憩開始の定型文を挿入"
+      "description": "テレワーク開始の定型文を挿入"
     },
     "insert-4": {
       "suggested_key": {
         "default": "Alt+4"
       },
-      "description": "休憩終了の定型文を挿入"
+      "description": "テレワーク終了の定型文を挿入"
     }
   }
 }

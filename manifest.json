@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "Slack 勤怠定型文ショートカット",
+  "version": "1.0.0",
+  "description": "ブラウザ版 Slack のメッセージ入力欄に、キーボードショートカットで勤怠定型文を素早く挿入・上書きします。",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "commands": {
+    "insert-1": {
+      "suggested_key": {
+        "default": "Alt+1"
+      },
+      "description": "出勤の定型文を挿入"
+    },
+    "insert-2": {
+      "suggested_key": {
+        "default": "Alt+2"
+      },
+      "description": "退勤の定型文を挿入"
+    },
+    "insert-3": {
+      "suggested_key": {
+        "default": "Alt+3"
+      },
+      "description": "休憩開始の定型文を挿入"
+    },
+    "insert-4": {
+      "suggested_key": {
+        "default": "Alt+4"
+      },
+      "description": "休憩終了の定型文を挿入"
+    }
+  }
+}
